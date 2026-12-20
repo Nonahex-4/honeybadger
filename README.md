@@ -5,7 +5,7 @@
 ### *Science of Fearlessness · Nauka nieustraszoności*
 
 **A roguelike deckbuilder about the most fearless animal on Earth.**
-**Roguelike karciany o najbardziej nieustraszonym zwierzęciu świata.**
+**Karciany roguelike o najbardziej nieustraszonym zwierzęciu świata.**
 
 [▶️ **PLAY / GRAJ**](https://nonahex-4.github.io/honeybadger/) · 🇬🇧 English · 🇵🇱 Polski
 
